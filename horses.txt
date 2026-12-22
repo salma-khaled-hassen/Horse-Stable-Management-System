@@ -1,0 +1,70 @@
+========================================
+          HORSE STABLE RECORD
+========================================
+
+Horse ID:       1
+Horse Name:     storm
+Horse Breed:    arabian
+Horse Age:      3 Years
+Horse Weight:   410.00 KG
+Health Status:  healthy
+
+----------------------------------------
+
+Horse ID:       2
+Horse Name:     Bella
+Horse Breed:    Thoroughbred
+Horse Age:      35 Years
+Horse Weight:   400.00 KG
+Health Status:  Need Checkup
+
+----------------------------------------
+
+Horse ID:       3
+Horse Name:     Max
+Horse Breed:    Friesian
+Horse Age:      10 Years
+Horse Weight:   450.00 KG
+Health Status:  Healthy
+
+----------------------------------------
+
+Horse ID:       4
+Horse Name:     Shadow
+Horse Breed:    Mustang
+Horse Age:      25 Years
+Horse Weight:   600.00 KG
+Health Status:  Healthy
+
+----------------------------------------
+
+Horse ID:       5
+Horse Name:     Luna
+Horse Breed:    Andalusian
+Horse Age:      10 Years
+Horse Weight:   220.00 KG
+Health Status:  Need Checkup
+
+----------------------------------------
+
+Horse ID:       6
+Horse Name:     Daisy
+Horse Breed:    Arabian
+Horse Age:      43 Years
+Horse Weight:   600.00 KG
+Health Status:  Sick
+
+----------------------------------------
+
+Horse ID:       7
+Horse Name:     Black beauty
+Horse Breed:    Friesian
+Horse Age:      26 Years
+Horse Weight:   500.00 KG
+Health Status:  Healthy
+
+----------------------------------------
+
+========================================
+             END OF RECORDS
+========================================
